@@ -3,40 +3,31 @@
 <title>Expressen Nyheter</title><style>
 *{box-sizing:border-box;margin:0}html,body{height:100%;background:#0b0d12;color:#fff;
 font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;overflow:hidden}
-header{position:fixed;top:0;left:0;right:0;height:9vh;display:flex;align-items:center;
-justify-content:space-between;padding:0 4vw;background:#e30613;font-size:3.4vh;font-weight:700}
-header span{font-weight:500;font-size:2.6vh;opacity:.9}
-.item{position:absolute;inset:9vh 0 0 0;display:flex;opacity:0;transition:opacity .8s;
-padding:4vh 4vw;gap:4vw;align-items:center}
-.item.on{opacity:1}
-.item img{flex:0 0 46%;max-width:46%;max-height:100%;object-fit:cover;border-radius:2vh}
-.txt{flex:1;min-width:0}
-h1{font-size:6.2vh;line-height:1.1;margin-bottom:3vh}
-p{font-size:3.6vh;line-height:1.35;color:#d6dae3;display:-webkit-box;-webkit-line-clamp:7;
+header{height:8vh;display:flex;align-items:center;justify-content:space-between;
+padding:0 2.5vw;background:#e30613;font-size:3.2vh;font-weight:700}
+header span{font-weight:500;font-size:2.4vh;opacity:.9}
+.grid{height:92vh;padding:1.6vh 1.6vw;display:grid;gap:1.6vh 1.2vw;
+grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)}
+.card{background:#161a23;border-radius:1.6vh;overflow:hidden;display:flex;flex-direction:column;min-height:0}
+.card img{width:100%;flex:1 1 0;min-height:0;object-fit:cover;display:block}
+.txt{padding:1.4vh 1.2vw 1.6vh;flex:0 0 auto}
+h1{font-size:3vh;line-height:1.15;margin-bottom:.8vh;display:-webkit-box;-webkit-line-clamp:3;
 -webkit-box-orient:vertical;overflow:hidden}
-small{display:block;margin-top:3vh;font-size:2.4vh;color:#8b93a5}
-@media (max-aspect-ratio:1/1){.item{flex-direction:column;justify-content:center}
-.item img{flex:none;max-width:100%;width:100%;max-height:38vh}h1{font-size:4.6vh}p{font-size:3vh}}
-.noimg img{display:none}
+p{font-size:2.1vh;line-height:1.3;color:#c3c9d6;display:-webkit-box;-webkit-line-clamp:3;
+-webkit-box-orient:vertical;overflow:hidden}
+.noimg img{display:none}.noimg .txt{flex:1}
+@media (max-aspect-ratio:1/1){.grid{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr)}
+h1{font-size:2.4vh}p{font-size:1.8vh}}
 </style></head><body>
 <header>Expressen Nyheter<span>Uppdaterad 15:41</span></header>
-<section class="item"><img src="https://static.bonniernews.se/ba/8a4bbda7-2e53-4322-807c-ed9d8a5f18d3.jpeg?crop=1884%2C1058%2Cx0%2Cy0" alt=""><div class="txt"><h1>Försvarsmakten fick varningsbrev – anställningen fortsatte</h1><p>Den svenske soldaten Merdan Esenov satte ett pris på huvudet på en av världens främsta Rysslandsexperter och hans familj: ”1500 euro för någon i hans blodslinje”.<br>– Det var ett direkt hot, säger professor Anders Åslund.<br>Försvarsmakten fick varningsbrev om hoten, och information om att Esenov avsåg strida i Ukraina för Ryssland – men lät anställningen fortsätta.</p><small>Mon, 21 Dec 2026 15:24:44 +0100</small></div></section>
-<section class="item"><img src="https://static.bonniernews.se/ba/e59d6310-e4d4-4da9-82a5-f862c450e84a.jpeg?crop=1884%2C1058%2Cx0%2Cy0" alt=""><div class="txt"><h1>Svenska soldaten drev trollfabrik</h1><p>Svenske soldaten Merdan Esenov agerade under flera år som en egen prorysk trollfabrik.<br>– Det här är jag innan jag saboterar styr- och kontrollsystemen i CV90 som skickades till Ukraina, skriver Esenov, 38, i ett inlägg där han ger fingret.<br>När inlägget görs är han anställd vid pansarbataljonen vid Norrbottens regemente I19, som kort efter blir Natos nordligaste svenska styrka.</p><small>Mon, 21 Dec 2026 15:24:41 +0100</small></div></section>
-<section class="item"><img src="https://static.bonniernews.se/ba/5fa27cb6-654a-44e9-8e8f-04fb9362f861.jpeg?crop=1884%2C1058%2Cx0%2Cy0" alt=""><div class="txt"><h1>Svenska soldaten stred för Putin – mot Ukraina</h1><p>Sveriges första kända krigare för Putin är en tidigare svensk soldat vid pansarbataljonen I19 i Boden, kan Expressen avslöja.<br>Under ett år stred Merdan Esenov, 38, vid fronten i Ukraina, för en brigad som misstänks ha använt kemiska vapen mot ukrainare.<br>– Den svenska stridsvagnskillen kommer nästa månad, skriver rekryteraren till en misstänkt rysk FSB-agent.</p><small>Mon, 21 Dec 2026 15:24:36 +0100</small></div></section>
-<section class="item"><img src="https://static.bonniernews.se/ba/22d6e927-8ab0-4ca5-a5b6-fc421fa05e69.jpeg?crop=1496%2C836%2Cx0%2Cy607" alt=""><div class="txt"><h1>Bank-id låg nere – utsatt för överbelastningsattack</h1><p>BankID utsattes för en överbelastningsattack och användare kunde inte logga in på måndagseftermiddagen.<br>– Vi beklagar de problem som de har orsakat våra kunder, säger pressansvarig Charlotte Pataky.<br>Västtrafik lät resenärer åka gratis i och med problemen att köpa biljetter, rapporterar GP.</p><small>Mon, 21 Dec 2026 14:41:37 +0100</small></div></section>
-<section class="item noimg"><div class="txt"><h1>Då sänks elskatten</h1><p>Regeringen har fattat beslut</p><small>Mon, 21 Dec 2026 14:37:06 +0100</small></div></section>
-<section class="item"><img src="https://static.bonniernews.se/ba/7159a243-1961-4ae3-9cff-d60d1906e6f9.jpeg?crop=2557%2C1438%2Cx0%2Cy51" alt=""><div class="txt"><h1>Covid-tester slut på apoteken</h1><p>Smittorna ökar och inför storhelgerna är det rusning efter covidtester på apoteken.<br>Men i de flesta hyllor ekar det tomt – och på nätet är det helt slut.</p><small>Mon, 21 Dec 2026 14:31:55 +0100</small></div></section>
-<section class="item noimg"><div class="txt"><h1>Bank-id ligger nere</h1><p>Överbelastningsattack mot tjänsten</p><small>Mon, 21 Dec 2026 14:24:03 +0100</small></div></section>
-<section class="item"><img src="https://static.bonniernews.se/ba/c5058656-0bb7-4bdc-ad28-60a8756e5d88.jpeg?crop=1918%2C1080%2Cx0%2Cy0" alt=""><div class="txt"><h1>En misstänkt för kryptorån i Tyresö – grov våldtäkt utreds</h1><p>En man är anhållen efter det misstänkta kryptorånet i Tyresö i förra veckan.<br>Han misstänks även för grov våldtäkt.</p><small>Mon, 21 Dec 2026 13:57:50 +0100</small></div></section>
-<section class="item noimg"><div class="txt"><h1>En misstänkt för kryptorån</h1><p>Par i 60-årsåldern fastbundna av maskerade rånare</p><small>Mon, 21 Dec 2026 13:24:12 +0100</small></div></section>
-<section class="item noimg"><div class="txt"><h1>Isbjörnar skjutna vid isländsk by</h1><p>Hundratals i insats på Island</p><small>Mon, 21 Dec 2026 13:04:03 +0100</small></div></section>
-<section class="item noimg"><div class="txt"><h1>Läcka hos apotekskedja</h1><p>Namn och mejladresser läckta</p><small>Mon, 21 Dec 2026 12:50:56 +0100</small></div></section>
-<section class="item"><img src="https://static.bonniernews.se/ba/37efa383-7656-486b-8f95-668741bd0fe9.jpeg?crop=2557%2C1440%2Cx0%2Cy0" alt=""><div class="txt"><h1>Kina bekräftar fall av mersvirus</h1><p>Tre fall av mersviruset har konstaterats i Kina, bekräftar WHO.<br>Det är de första fallen i landet på elva år. <br>En av de som insjuknat har dött.</p><small>Mon, 21 Dec 2026 12:05:25 +0100</small></div></section>
+<div class="grid"><article class="card"><img src="https://static.bonniernews.se/ba/8a4bbda7-2e53-4322-807c-ed9d8a5f18d3.jpeg?crop=1884%2C1058%2Cx0%2Cy0" alt=""><div class="txt"><h1>Försvarsmakten fick varningsbrev – anställningen fortsatte</h1><p>Den svenske soldaten Merdan Esenov satte ett pris på huvudet på en av världens främsta Rysslandsexperter och hans familj: ”1500 euro för någon i hans blodslinje”.</p></div></article>
+<article class="card"><img src="https://static.bonniernews.se/ba/e59d6310-e4d4-4da9-82a5-f862c450e84a.jpeg?crop=1884%2C1058%2Cx0%2Cy0" alt=""><div class="txt"><h1>Svenska soldaten drev trollfabrik</h1><p>Svenske soldaten Merdan Esenov agerade under flera år som en egen prorysk trollfabrik.</p></div></article>
+<article class="card"><img src="https://static.bonniernews.se/ba/5fa27cb6-654a-44e9-8e8f-04fb9362f861.jpeg?crop=1884%2C1058%2Cx0%2Cy0" alt=""><div class="txt"><h1>Svenska soldaten stred för Putin – mot Ukraina</h1><p>Sveriges första kända krigare för Putin är en tidigare svensk soldat vid pansarbataljonen I19 i Boden, kan Expressen avslöja.</p></div></article>
+<article class="card"><img src="https://static.bonniernews.se/ba/22d6e927-8ab0-4ca5-a5b6-fc421fa05e69.jpeg?crop=1496%2C836%2Cx0%2Cy607" alt=""><div class="txt"><h1>Bank-id låg nere – utsatt för överbelastningsattack</h1><p>BankID utsattes för en överbelastningsattack och användare kunde inte logga in på måndagseftermiddagen.</p></div></article>
+<article class="card noimg"><div class="txt"><h1>Då sänks elskatten</h1><p>Regeringen har fattat beslut</p></div></article>
+<article class="card"><img src="https://static.bonniernews.se/ba/7159a243-1961-4ae3-9cff-d60d1906e6f9.jpeg?crop=2557%2C1438%2Cx0%2Cy51" alt=""><div class="txt"><h1>Covid-tester slut på apoteken</h1><p>Smittorna ökar och inför storhelgerna är det rusning efter covidtester på apoteken.</p></div></article></div>
 <script>
-var els=document.querySelectorAll('.item'),i=0;
-function show(){els.forEach(function(e,n){e.classList.toggle('on',n===i)});i=(i+1)%els.length}
-if(els.length){show();setInterval(show,12*1000)}
 setTimeout(function(){location.reload()},5*60*1000);
-document.querySelectorAll('.item img').forEach(function(im){
+document.querySelectorAll('.card img').forEach(function(im){
 im.onerror=function(){im.parentNode.classList.add('noimg')}});
 </script></body></html>
